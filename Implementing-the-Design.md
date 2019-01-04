@@ -43,7 +43,7 @@ Using the icons depends on the technology stack you are using. Here are examples
 * [[Font Awesome for React Apps]]
 * [[Font Awesome for Angular Apps]]
 
-## Installing and Using HighlightJS
+### Installing and Using HighlightJS
 
 [HighlightJS](https://highlightjs.org/) is used on some pages to show code/JSON snippets. HighlightJS must be bound to specific elements on the page. Example implementations for Vue, React, and Angular are below:
 
