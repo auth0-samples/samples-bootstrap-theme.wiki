@@ -1,5 +1,3 @@
-# Using Font Awesome in Vue apps
-
 ```bash
 npm install --save-dev @fortawesome/vue-fontawesome
 ```
