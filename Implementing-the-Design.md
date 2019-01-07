@@ -2,7 +2,7 @@ This document is designed to serve as a guide for implementing the custom quicks
 
 The ultimate goal would be to push as much of the design implementation as possible into this library. As such, as suggestions for doing so would be welcome.
 
-![Theme preview](https://github.com/auth0-samples/samples-bootstrap-theme/blob/master/docs/images/app-homepage.png)
+![Theme preview](https://github.com/auth0-samples/samples-bootstrap-theme/blob/master/docs/images/preview-home.png)
 
 There are various parts to this implementation:
 
