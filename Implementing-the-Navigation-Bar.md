@@ -22,9 +22,7 @@ The majority of the markup is standard Bootstrap navigation bar implementation, 
 
 > **Note**: The Auth0 logo is implemented as an inline `.svg` inside the CSS file, and so all that is needed by the implemenation is to add a `div` with a class of `logo`.
 
-## Working Responsively
-
-
+For the menu to work responsively and look correct in both small and large screen resolutions, the menu is implemented twice; one for small screens when the responsive menu kicks in, and again for large screen sizes. The different versions are hidden or shown based on the [Bootstrap display classes](https://getbootstrap.com/docs/4.0/utilities/display/#hiding-elements).
 
 ## The Code
 
