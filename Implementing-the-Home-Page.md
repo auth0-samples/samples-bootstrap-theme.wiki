@@ -6,6 +6,26 @@ The homepage is mostly made up of standard Bootstrap markup with a couple of cus
 
 The logo is a static image, which should be placed into your public folder and simply referenced in the HTML.
 
+## Page Head Content
+
+The page heading content is simply a heading with a leading paragraph:
+
+```html
+<div class="text-center hero">
+  <img class="mb-3 app-logo" src="/logo.png" alt="Vue.js logo">
+  <h1 class="mb-4">Vue.js Sample Project</h1>
+  
+  <p class="lead">
+    This is a sample application that demonstrates an authentication flow for an SPA, using
+    <a href="https://vuejs.org">Vue.js</a>
+  </p>
+</div>
+```
+
+The link should refer to the particular technology for your Quickstart. For example, the React quickstart could link to something like the [React Homepage](https://reactjs.org/).
+
+Notice the `hero` and `app-logo` classes, which are used to set appropriate margins, padding, and font sizes.
+
 ## The Main Content Area
 
 The layout for the content area after the horizontal break is mostly made up from Bootstrap's built-in grid styles.
