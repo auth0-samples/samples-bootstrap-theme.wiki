@@ -59,7 +59,7 @@ Rather than provide an implementation for each framework, here is the complete a
               <button
                 id="qsLoginBtn"
                 class="btn btn-primary btn-margin"
-              >Login</button>
+              >Log in</button>
             </li>
             <!-- / Login button -->
 
