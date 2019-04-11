@@ -5,10 +5,9 @@ npm i --save-dev @fortawesome/react-fontawesome
 Add the following to your application entrypoint:
 ```js
 import { library } from '@fortawesome/fontawesome-svg-core'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faIgloo } from '@fortawesome/free-solid-svg-icons'
+import { faLink } from '@fortawesome/free-solid-svg-icons'
 
-library.add(faIgloo)
+library.add(faLink)
 ```
 
 To use the icon inside a component:
