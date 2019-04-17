@@ -2,6 +2,27 @@
 
 The demo app includes the ability to call an external API. The response from the API is simply written out to the page inside a code block enhanced using [HighlightJS](https://highlightjs.org/).
 
+## Navigation
+
+The app should include a navigation link to the `/external-api` page, with the following markup:
+
+```html
+<ul class="navbar-nav mr-auto">
+  <li class="nav-item">
+    <a href="/" class="nav-link">Home</a>
+  </li>
+
+  <!-- Only shown when authenticated -->
+  <li class="nav-item">
+    <a href="/external-api" class="nav-link">External API</a>
+  </li>
+</ul>
+```
+
+> Note: The `/external-api` link should only be shown when the user has been authenticated. Also, it should use whatever framework-appropriate components are available to render the link. e.g., Vue uses `<router-link>`.
+
+## Page Content
+
 The main bulk of this page uses standard Bootstrap markup except for the API response block, which requires a couple of classes to be added.
 
 This is the key markup:
