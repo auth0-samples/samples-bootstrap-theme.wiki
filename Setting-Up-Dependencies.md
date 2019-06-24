@@ -1,4 +1,4 @@
-This guide assumes that the project uses some kind of build tool or CLI, such as [Webpack](https://webpack.js.org/) or [`create-react-app`](https://reactjs.org/docs/create-a-new-react-app.html#create-react-app) (which uses Webpack).
+> **Note:** This guide assumes that the project uses some kind of build tool or CLI, such as [Webpack](https://webpack.js.org/) or [`create-react-app`](https://reactjs.org/docs/create-a-new-react-app.html#create-react-app) (which uses Webpack).
 
 ## Using the Theme Assets
 
