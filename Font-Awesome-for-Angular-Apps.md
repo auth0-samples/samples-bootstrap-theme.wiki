@@ -44,3 +44,9 @@ export class HomeContentComponent {
   faLink = faLink;
 }
 ```
+
+Finally, explicitly reference the icon in the component HTML file:
+
+```html
+<fa-icon [icon]="faLink"></fa-icon>
+```
