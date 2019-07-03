@@ -7,6 +7,7 @@ The ultimate goal would be to push as much of the design implementation as possi
 There are various parts to this implementation:
 
 * [[Setting Up Dependencies]]
+* [[Implementing the page layout]]
 * [[Implementing the Navigation Bar]]
 * [[Implementing the Home Page]]
 * [[Implementing the Profile Page]]
