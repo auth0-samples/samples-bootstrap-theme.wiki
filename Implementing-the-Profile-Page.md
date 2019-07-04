@@ -8,18 +8,18 @@ The implementation mostly makes use of built-in Bootstrap styles for margins and
 <div class="container">
   <div class="row align-items-center profile-header">
     <div class="col-md-2">
-      <img :src="profile.picture" class="rounded-circle img-fluid profile-picture">
+      <img src="<IMG URL HERE>" class="rounded-circle img-fluid profile-picture mb-3 mb-md-0">
     </div>
     <div class="col-md">
-      <h2>{{ profile.name }}</h2>
-      <p class="lead text-muted">{{ profile.email }}</p>
+      <h2><!-- user profile name here --></h2>
+      <p class="lead text-muted"><!-- user's email address here --></p>
     </div>
   </div>
 
   <div class="row">
-    <pre v-highlightjs class="rounded"><code class="json">{{ JSON.stringify(profile, null, 2) }}</code></pre>
+    <pre class="rounded"><code class="json"><!-- JSON.stringify(profile, null, 2) --></code></pre>
   </div>
 </div>
 ```
 
-The `profile` symbol should be an object that contains the profile data from the ID Token.
+In the sample above, the user's profile image, name, and email address should be inserted into the correct points as instructed by the templating library in use. For JavaScript applications, `JSON.stringify` is enough to write out the token claims into a `code` block styled by Highlight.js.
