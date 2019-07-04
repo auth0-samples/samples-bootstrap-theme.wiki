@@ -72,16 +72,16 @@ Rather than provide an implementation for each framework, here is the complete a
                 data-toggle="dropdown"
               >
                 <!-- Profile image should be set to the profile picture from the id token -->
-                <img src="profile.jpg" alt="Profile picture" class="nav-user-profile">
+                <img src="profile.jpg" alt="Profile picture" class="nav-user-profile rounded-circle" style="width: 75px">
               </a>
-              <div class="dropdown-menu dropdown-menu-right">
+              <div class="dropdown-menu dropdown-menu-left">
                 <!-- Show the user's full name from the id token here -->
                 <div class="dropdown-header">User's full name here</div>
                 <a href="/profile" class="dropdown-item dropdown-profile">
-                  <span class="icon icon-profile"></span> Profile
+                  <i class="fas fa-user mr-3"></i> Profile
                 </a>
                 <a href="#" class="dropdown-item">
-                  <span class="icon icon-power"></span> Log out
+                  <i class="fas fa-power-off mr-3"></i> Log out
                 </a>
               </div>
             </li>
@@ -96,23 +96,23 @@ Rather than provide an implementation for each framework, here is the complete a
           <!-- /Responsive login button -->
 
           <!-- Responsive profile dropdown: show if authenticated -->
-          <ul class="navbar-nav d-md-none">
+          <ul class="navbar-nav d-md-none justify-content-between" style="min-height: 170px">
             <li class="nav-item">
               <span class="user-info">
                 <!-- Profile image should be set to the profile picture from the id token -->
-                <img alt="Profile picture" class="nav-user-profile d-inline-block">
+                <img alt="Profile picture" class="nav-user-profile d-inline-block rounded-circle mr-3" style="width: 75px">
                 <!-- Show the user's full name from the id token here -->
                 <h6 class="d-inline-block">User's full name here</h6>
               </span>
             </li>
             <li>
-              <span class="icon icon-profile"></span>
+              <i class="fas fa-user mr-3"></i>
               <a href="/profile">Profile</a>
             </li>
 
             <li>
-              <span class="icon icon-power"></span>
-              <a href="#">Log out</a>
+              <i class="fas fa-power-off mr-3"></i>
+              <button class="btn btn-link p-0" id="qsLogoutBtn">Log out</button>
             </li>
           </ul>
         </div>
