@@ -11,7 +11,7 @@ The logo is a static image, which should be placed into your public folder and s
 The page heading content is simply a heading with a leading paragraph:
 
 ```html
-<div class="text-center hero">
+<div class="text-center hero my-5">
   <img class="mb-3 app-logo" src="/logo.png" alt="Vue.js logo">
   <h1 class="mb-4">Vue.js Sample Project</h1>
   
@@ -33,10 +33,10 @@ The layout for the content area after the horizontal break is mostly made up fro
 The columns holding the content are 5 units wide each, with a responsive `md-*` gutter in the middle. As such, the markup looks like this:
 
 ```html
-<div class="next-steps">
+<div class="next-steps my-5">
     <h2 class="mt-5 text-center">What can I do next?</h2>
     <div class="row">
-        <div class="col-md-5">
+        <div class="col-md-5 mb-4">
           <h6 class="mb-3">
             <!-- heading -->
           </h6>
@@ -45,7 +45,7 @@ The columns holding the content are 5 units wide each, with a responsive `md-*` 
 
         <div class="col-md"></div>
 
-        <div class="col-md-5">
+        <div class="col-md-5 mb-4">
           <h6 class="mb-3">
             <!-- heading -->
           </h6>
@@ -55,7 +55,7 @@ The columns holding the content are 5 units wide each, with a responsive `md-*` 
 
     <!-- second row -->
     <div class="row">
-        <div class="col-md-5">
+        <div class="col-md-5 mb-4">
           <h6 class="mb-3">
             <!-- heading -->
           </h6>
@@ -64,7 +64,7 @@ The columns holding the content are 5 units wide each, with a responsive `md-*` 
 
         <div class="col-md"></div>
 
-        <div class="col-md-5">
+        <div class="col-md-5 mb-4">
           <h6 class="mb-3">
             <!-- heading -->
           </h6>
