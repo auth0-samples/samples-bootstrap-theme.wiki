@@ -1,0 +1,13 @@
+An example of the footer markup:
+
+```html
+<footer class="bg-light p-3 text-center">
+  <div class="logo"></div>
+  <p>
+    Sample project provided by
+    <a href="https://auth0.com">Auth0</a>
+  </p>
+</footer>
+```
+
+The element with the `.logo` class provides the Auth0 logo in SVG format.
