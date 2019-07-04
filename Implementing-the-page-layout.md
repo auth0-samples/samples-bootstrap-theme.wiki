@@ -4,6 +4,8 @@ The page layout includes three main elements:
 * The main content area
 * The footer
 
+![Page layout](https://github.com/auth0-samples/samples-bootstrap-theme/blob/master/docs/images/preview-home-layout.png)
+
 The general markup of the page should look something like the following, notwithstanding individual framework requirements:
 
 ```html
