@@ -1,15 +1,5 @@
 > **Note:** This guide assumes that the project uses some kind of build tool or CLI, such as [Webpack](https://webpack.js.org/) or [`create-react-app`](https://reactjs.org/docs/create-a-new-react-app.html#create-react-app) (which uses Webpack).
 
-## Using the Theme Assets
-
-To integrate the theme assets into a project, first import the CSS and JavaScript into the main entry point of the application:
-
-```js
-import "jquery";
-import "samples-bootstrap-theme";
-import "samples-bootstrap-theme/dist/css/auth0-theme.css";
-```
-
 ### Installing and configuring icons
 
 The theme makes use of certain icons, such as the link icon that appears on the home page. This guide will demonstrate how to add these icons using [Font Awesome](https://fontawesome.com/), although the same icons could be found on different icon packs.
