@@ -29,7 +29,6 @@ For the menu to work responsively and look correct in both small and large scree
 Rather than provide an implementation for each framework, here is the complete annotated markup for the navigation bar that should be adapted to fit your own implemenation:
 
 ```html
-<template>
   <div class="nav-container">
     <nav class="navbar navbar-expand-md navbar-light bg-light">
       <div class="container">
@@ -119,5 +118,4 @@ Rather than provide an implementation for each framework, here is the complete a
       </div>
     </nav>
   </div>
-</template>
 ```
